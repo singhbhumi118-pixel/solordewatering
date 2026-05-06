@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaClear | Solar Dewatering Solutions</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom 3D Flip Card CSS */
+        .perspective-1000 { perspective: 1000px; }
+        .transform-style-3d { transform-style: preserve-3d; }
+        .backface-hidden { backface-visibility: hidden; }
+        .rotate-y-180 { transform: rotateY(180deg); }
+        
+        .card-inner {
+            transition: transform 0.7s cubic-bezier(0.4, 0.2, 0.2, 1);
+        }
+        
+        /* Flips the card when the 'flipped' class is toggled via click/touch */
+        .card.flipped .card-inner {
+            transform: rotateY(180deg);
+        }
+
+        /* Ensure images fit beautifully inside the front card */
+        .problem-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 0.5rem;
+            margin-bottom: 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* Scrollbar for the back card just in case text is very long on small screens */
+        .card-back-content::-webkit-scrollbar { width: 6px; }
+        .card-back-content::-webkit-scrollbar-thumb { background-color: #4b5563; border-radius: 10px; }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md py-4 px-6 fixed w-full z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-700">AquaClear Solar</div>
+            <ul class="flex space-x-6 text-sm font-medium text-gray-600">
+                <li><a href="#home" class="hover:text-blue-600 transition">Home</a></li>
+                <li><a href="#troubleshooting" class="hover:text-blue-600 transition">Diagnostics</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-16 px-6 text-center bg-gradient-to-b from-blue-100 to-gray-100">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-5xl font-extrabold text-gray-900 mb-6 tracking-tight">Advanced Solar Dewatering Diagnostics</h1>
+            <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                Water pooling at the lower edge of solar panels causes hot spots, permanent glass etching, and severe power loss. Touch any problem card below to view the visual and flip it over to reveal detailed, actionable engineering solutions.
+            </p>
+        </div>
+    </section>
+
+    <!-- Interactive Troubleshooting Section -->
+    <section id="troubleshooting" class="py-12 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <!-- Card 1: Capillary Stagnation -->
+                <div class="card perspective-1000 w-full h-[500px] cursor-pointer" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner relative w-full h-full transform-style-3d shadow-2xl rounded-2xl">
+                        <!-- Front -->
+                        <div class="absolute w-full h-full backface-hidden bg-white border border-gray-200 rounded-2xl p-6 flex flex-col justify-start items-center">
+                            <img src="https://images.unsplash.com/photo-1509391366360-1e97f52ce23b?auto=format&fit=crop&w=600&q=80" alt="Solar Farm Stagnation" class="problem-img">
+                            <h3 class="text-2xl font-bold text-gray-800 w-full text-left">1. Capillary Stagnation</h3>
+                            <p class="text-sm text-gray-600 mt-3 text-left w-full">Water remains trapped at the bottom aluminum frame edge due to high surface tension, failing to drain off the glass.</p>
+                            <div class="mt-auto text-blue-600 font-semibold text-sm w-full text-left flex items-center">
+                                <span>Touch to view solution</span> <span class="ml-2 text-xl">↻</span>
+                            </div>
+                        </div>
+                        <!-- Back -->
+                        <div class="absolute w-full h-full backface-hidden rotate-y-180 bg-slate-800 text-white rounded-2xl p-6 flex flex-col">
+                            <h3 class="text-2xl font-bold mb-4 text-blue-400 border-b border-gray-600 pb-2 text-left">Solution: Drainage Clips</h3>
+                            <div class="card-back-content overflow-y-auto text-left flex-grow">
+                                <p class="text-sm leading-relaxed mb-4 text-gray-300">
+                                    To effectively combat capillary stagnation where water is trapped by surface tension at the lower frame edge, you must install hydrophilic polymer drainage clips. These specialized clips actively break the surface tension, allowing water to flow freely off the panel. Regular maintenance should ensure these clips remain free of dirt and debris, as blocked clips will cause water to back up again, reducing efficiency and potentially causing long-term weather-seal degradation.
+                                </p>
+                            </div>
+                            <code class="bg-black text-green-400 p-3 rounded text-xs w-full text-left border-l-4 border-green-500 mt-4 block">Action Code: INST-CLIP-35MM-Q1</code>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Dust Caking & Mud Ribbons -->
+                <div class="card perspective-1000 w-full h-[500px] cursor-pointer" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner relative w-full h-full transform-style-3d shadow-2xl rounded-2xl">
+                        <!-- Front -->
+                        <div class="absolute w-full h-full backface-hidden bg-white border border-gray-200 rounded-2xl p-6 flex flex-col justify-start items-center">
+                            <img src="https://images.unsplash.com/photo-1521618755572-156ae0cdd74d?auto=format&fit=crop&w=600&q=80" alt="Dusty Solar Panel" class="problem-img">
+                            <h3 class="text-2xl font-bold text-gray-800 w-full text-left">2. Dust Caking</h3>
+                            <p class="text-sm text-gray-600 mt-3 text-left w-full">Stagnant water mixes with atmospheric dust. Upon evaporation, it leaves behind thick, baked-on "mud ribbons" at the lower edge.</p>
+                            <div class="mt-auto text-blue-600 font-semibold text-sm w-full text-left flex items-center">
+                                <span>Touch to view solution</span> <span class="ml-2 text-xl">↻</span>
+                            </div>
+                        </div>
+                        <!-- Back -->
+                        <div class="absolute w-full h-full backface-hidden rotate-y-180 bg-slate-800 text-white rounded-2xl p-6 flex flex-col">
+                            <h3 class="text-2xl font-bold mb-4 text-blue-400 border-b border-gray-600 pb-2 text-left">Solution: Tilt & Brush</h3>
+                            <div class="card-back-content overflow-y-auto text-left flex-grow">
+                                <p class="text-sm leading-relaxed mb-4 text-gray-300">
+                                    When mud ribbons and severe dust caking occur along the bottom edge, a multi-faceted approach is required. First, consider increasing the structural tilt angle of the solar array by at least five degrees to encourage natural gravitational runoff. Additionally, deploy automated dry-brushing robotic mechanisms on a weekly schedule. If the caking is already severe, an initial manual wet wash with deionized water is strictly necessary to restore the panel surface before starting the automated regimen.
+                                </p>
+                            </div>
+                            <code class="bg-black text-green-400 p-3 rounded text-xs w-full text-left border-l-4 border-green-500 mt-4 block">Action Code: TILT-ADJ-5D / BRUSH-WKLY</code>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Algae & Lichen Growth -->
+                <div class="card perspective-1000 w-full h-[500px] cursor-pointer" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner relative w-full h-full transform-style-3d shadow-2xl rounded-2xl">
+                        <!-- Front -->
+                        <div class="absolute w-full h-full backface-hidden bg-white border border-gray-200 rounded-2xl p-6 flex flex-col justify-start items-center">
+                            <img src="https://images.unsplash.com/photo-1548611716-3001aa0abdb0?auto=format&fit=crop&w=600&q=80" alt="Algae Environment" class="problem-img">
+                            <h3 class="text-2xl font-bold text-gray-800 w-full text-left">3. Algae & Lichen Growth</h3>
+                            <p class="text-sm text-gray-600 mt-3 text-left w-full">Humid environments combined with standing water lead to stubborn organic growth, resulting in severe micro-shading.</p>
+                            <div class="mt-auto text-blue-600 font-semibold text-sm w-full text-left flex items-center">
+                                <span>Touch to view solution</span> <span class="ml-2 text-xl">↻</span>
+                            </div>
+                        </div>
+                        <!-- Back -->
+                        <div class="absolute w-full h-full backface-hidden rotate-y-180 bg-slate-800 text-white rounded-2xl p-6 flex flex-col">
+                            <h3 class="text-2xl font-bold mb-4 text-blue-400 border-b border-gray-600 pb-2 text-left">Solution: Photocatalytic Coating</h3>
+                            <div class="card-back-content overflow-y-auto text-left flex-grow">
+                                <p class="text-sm leading-relaxed mb-4 text-gray-300">
+                                    Persistent moisture at the panel edges creates a perfect micro-environment for algae, lichen, and fungal growth. The primary solution is to apply a specialized titanium dioxide (TiO2) photocatalytic anti-microbial coating to the affected areas. This advanced layer utilizes UV light to actively break down organic matter and prevent spores from adhering to the glass. Furthermore, improving edge drainage with clips is essential to permanently remove the standing water that allows these organisms to thrive.
+                                </p>
+                            </div>
+                            <code class="bg-black text-green-400 p-3 rounded text-xs w-full text-left border-l-4 border-green-500 mt-4 block">Action Code: COAT-TIO2-AM</code>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Mineral Scaling / Hard Water -->
+                <div class="card perspective-1000 w-full h-[500px] cursor-pointer" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner relative w-full h-full transform-style-3d shadow-2xl rounded-2xl">
+                        <!-- Front -->
+                        <div class="absolute w-full h-full backface-hidden bg-white border border-gray-200 rounded-2xl p-6 flex flex-col justify-start items-center">
+                            <img src="https://images.unsplash.com/photo-1515594833215-685cb524d775?auto=format&fit=crop&w=600&q=80" alt="Water Stains on Glass" class="problem-img">
+                            <h3 class="text-2xl font-bold text-gray-800 w-full text-left">4. Mineral Scaling</h3>
+                            <p class="text-sm text-gray-600 mt-3 text-left w-full">Evaporating pooled water leaves behind calcium and magnesium deposits, creating opaque white stains that block irradiance.</p>
+                            <div class="mt-auto text-blue-600 font-semibold text-sm w-full text-left flex items-center">
+                                <span>Touch to view solution</span> <span class="ml-2 text-xl">↻</span>
+                            </div>
+                        </div>
+                        <!-- Back -->
+                        <div class="absolute w-full h-full backface-hidden rotate-y-180 bg-slate-800 text-white rounded-2xl p-6 flex flex-col">
+                            <h3 class="text-2xl font-bold mb-4 text-blue-400 border-b border-gray-600 pb-2 text-left">Solution: RO Wash & Active Drain</h3>
+                            <div class="card-back-content overflow-y-auto text-left flex-grow">
+                                <p class="text-sm leading-relaxed mb-4 text-gray-300">
+                                    Hard water stains and mineral scaling happen when pooled water evaporates, leaving behind stubborn calcium and magnesium deposits that degrade performance. To resolve this, technicians must clean the panels using a mild acidic solution or pure reverse osmosis (RO) deionized water. To prevent future scaling, it is critical to implement active edge dewatering systems that physically remove water before evaporation occurs. Ensure no hard tap water is ever used during routine maintenance.
+                                </p>
+                            </div>
+                            <code class="bg-black text-green-400 p-3 rounded text-xs w-full text-left border-l-4 border-green-500 mt-4 block">Action Code: WASH-RO-DI-MNT</code>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: Avian Droppings & Acidic Pooling -->
+                <div class="card perspective-1000 w-full h-[500px] cursor-pointer" onclick="this.classList.toggle('flipped')">
+                    <div class="card-inner relative w-full h-full transform-style-3d shadow-2xl rounded-2xl">
+                        <!-- Front -->
+                        <div class="absolute w-full h-full backface-hidden bg-white border border-gray-200 rounded-2xl p-6 flex flex-col justify-start items-center">
+                            <img src="https://images.unsplash.com/photo-1559302504-64aae6ca6b6f?auto=format&fit=crop&w=600&q=80" alt="Birds near Solar Field" class="problem-img">
+                            <h3 class="text-2xl font-bold text-gray-800 w-full text-left">5. Acidic Pooling (Avian)</h3>
+                            <p class="text-sm text-gray-600 mt-3 text-left w-full">Bird droppings mixing with stagnant edge-water creates highly corrosive micro-pools that permanently etch the solar glass.</p>
+                            <div class="mt-auto text-blue-600 font-semibold text-sm w-full text-left flex items-center">
+                                <span>Touch to view solution</span> <span class="ml-2 text-xl">↻</span>
+                            </div>
+                        </div>
+                        <!-- Back -->
+                        <div class="absolute w-full h-full backface-hidden rotate-y-180 bg-slate-800 text-white rounded-2xl p-6 flex flex-col">
+                            <h3 class="text-2xl font-bold mb-4 text-blue-400 border-b border-gray-600 pb-2 text-left">Solution: Enzymatic Wash & Deterrent</h3>
+                            <div class="card-back-content overflow-y-auto text-left flex-grow">
+                                <p class="text-sm leading-relaxed mb-4 text-gray-300">
+                                    Bird droppings combined with stagnant water create highly acidic localized pools that not only block sunlight causing severe hot spots but can also chemically etch the anti-reflective coating on the solar glass. The solution requires immediate localized cleaning using a soft microfiber brush and an approved enzymatic solar cleaner. Furthermore, installing avian deterrent systems, such as reflective spinners, ultrasonic devices, or physical spikes on nearby structures, will greatly reduce future bird activity.
+                                </p>
+                            </div>
+                            <code class="bg-black text-green-400 p-3 rounded text-xs w-full text-left border-l-4 border-green-500 mt-4 block">Action Code: CLEAN-ENZ / DETER-AVN</code>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-10 text-center mt-10">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-xl font-semibold text-white mb-2">AquaClear Engineering Support</h2>
+            <p class="mb-4 text-sm">Deploying correct Action Codes ensures maximum solar yield and longevity.</p>
+            <p class="text-xs">&copy; 2026 AquaClear Solar Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
